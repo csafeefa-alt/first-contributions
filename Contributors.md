@@ -47,6 +47,7 @@
 - [Shaurya Sharma](https://github.com/shaurya-sharma123)
 - [Dev Varshney](https://github.com/dev200413y)
 - [Mrunalraul](https://github.com/mrunalraul)
+- [afeefa cs](https://https://github.com/csafeefa-alt)
 - [Anish] (https://github.com/anishbasnetAB)
 - [Yhb1213](https://github.com/Yhb1213)\
 - [Rishika Chouhan](https://github.com/rishikachouhan075)
